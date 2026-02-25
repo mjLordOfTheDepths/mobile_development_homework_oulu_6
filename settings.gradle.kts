@@ -21,3 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "Homework5"
 include(":app")
+include(":app")
